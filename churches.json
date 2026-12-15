@@ -1,0 +1,1498 @@
+{
+ "about": "The church family tree. Each entry is one church family. parent = the church it split from. end = true means the tree stops here and smaller splits go in the drop-down (more). Everything else is the page you see when you open it.",
+ "nodes": [
+  {
+   "id": "early",
+   "name": "The Early Church",
+   "year": "about AD 30",
+   "short": "The one Church of the apostles, from Pentecost.",
+   "summary": "The Church began at Pentecost, when the Holy Spirit came on the apostles in Jerusalem (Acts 2). It spread through the Roman Empire and beyond, led by bishops in each city. Its faith was set out at the great councils, above all the Nicene Creed (325, completed 381). Every church in this tree traces itself back to it.",
+   "verses": [
+    {
+     "ref": "Acts 2:42",
+     "why": "What the first Christians did together: the apostles’ teaching, fellowship, the breaking of bread and prayer."
+    },
+    {
+     "ref": "Matthew 28:19",
+     "why": "The Great Commission: make disciples of all nations, baptizing them."
+    },
+    {
+     "ref": "Ephesians 4:4",
+     "why": "“One body, and one Spirit”: the unity every later church claims to keep."
+    }
+   ],
+   "sayings": [
+    {
+     "text": "Maranatha: “Our Lord, come!”",
+     "who": "Aramaic prayer of the first Christians (1 Corinthians 16:22)"
+    },
+    {
+     "text": "Jesus is Lord.",
+     "who": "The earliest Christian confession (Romans 10:9)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Britannica: Christianity, the early Church",
+     "url": "https://www.britannica.com/topic/Christianity"
+    }
+   ]
+  },
+  {
+   "id": "east",
+   "parent": "early",
+   "name": "Church of the East",
+   "also": "Assyrian Church",
+   "year": "431",
+   "short": "Did not accept the Council of Ephesus (431).",
+   "split": "The Council of Ephesus (431) condemned Nestorius, Patriarch of Constantinople, over how Christ’s divine and human natures are united and whether Mary may be called Theotokos (“God-bearer”). The churches of the Persian Empire did not accept the council and went their own way.",
+   "summary": "The church of Mesopotamia and Persia, which carried the Gospel along the Silk Road as far as India, Central Asia and China (the Xi’an Stele of 781). It worships in Syriac and today is centred in Iraq, Iran, Syria and the wider world."
+  },
+  {
+   "id": "oriental",
+   "parent": "early",
+   "name": "Oriental Orthodox",
+   "year": "451",
+   "short": "Did not accept the Council of Chalcedon (451).",
+   "split": "The Council of Chalcedon (451) taught that Christ is one person “in two natures”. The churches of Egypt, Syria and Armenia held to Saint Cyril’s wording “one nature of God the Word incarnate” and rejected the council. Today both sides largely agree they believe the same about Christ in different words.",
+   "summary": "A family of ancient churches in Egypt, Ethiopia, Eritrea, Syria, Armenia and India. They keep the first three councils, very old liturgies and long fasts."
+  },
+  {
+   "id": "orthodox",
+   "parent": "early",
+   "name": "Eastern Orthodox",
+   "year": "1054",
+   "short": "The Great Schism between East and West (1054).",
+   "split": "In 1054 the legates of Pope Leo IX and the Patriarch of Constantinople, Michael Cerularius, excommunicated each other. Behind it lay the Pope’s claim to authority over the whole Church and the Western addition of “and the Son” (Filioque) to the Nicene Creed, along with smaller differences such as leavened or unleavened bread. The break hardened after Crusaders sacked Constantinople in 1204. The excommunications were lifted in 1965, but the two churches are still not in communion.",
+   "summary": "A family of self-governing churches (Greek, Russian, Serbian, Romanian, Antiochian and others) that share one faith and one communion. The Patriarch of Constantinople is honoured as “first among equals”, but no one bishop rules the others. The Orthodox see themselves as the continuing Church of the apostles and the seven Ecumenical Councils, with over 200 million members.",
+   "beliefs": [
+    "Holy Tradition: Scripture read within the living teaching of the Church, the Fathers and the seven Ecumenical Councils (325 to 787).",
+    "The Holy Spirit proceeds from the Father; the Creed is said without “and the Son”.",
+    "Theosis: salvation as being made one with God by grace (2 Peter 1:4).",
+    "Icons are venerated (honoured, not worshipped), as the Seventh Council (787) taught.",
+    "The Holy Mysteries (sacraments), including Baptism by immersion, Chrismation and the Eucharist given together, even to infants.",
+    "Mary is honoured as Theotokos, the Mother of God."
+   ],
+   "works": [
+    {
+     "art": "trinity-rublev",
+     "why": "Andrei Rublev’s Holy Trinity (about 1411), the best-known Russian icon."
+    },
+    {
+     "art": "pantocrator-sinai",
+     "why": "Christ Pantocrator from Saint Catherine’s Monastery, Sinai: one of the oldest icons that survives (500s)."
+    },
+    {
+     "art": "vladimir",
+     "why": "The Virgin of Vladimir, a model for Russian icons of the Mother of God."
+    },
+    {
+     "art": "resurrection-greek",
+     "why": "The Anastasis: the Orthodox icon of the Resurrection, Christ pulling Adam and Eve from Hades."
+    },
+    {
+     "art": "dormition",
+     "why": "The Dormition, one of the Twelve Great Feasts."
+    },
+    {
+     "art": "orthodox-cross",
+     "why": "The three-bar Orthodox cross."
+    },
+    {
+     "art": "ic-xc-nika",
+     "why": "IC XC NIKA, “Jesus Christ conquers”."
+    }
+   ],
+   "verses": [
+    {
+     "ref": "John 1:14",
+     "why": "“The Word was made flesh”: because God became visible, he can be shown in icons."
+    },
+    {
+     "ref": "2 Peter 1:4",
+     "why": "“Partakers of the divine nature”: the root of theosis."
+    },
+    {
+     "ref": "John 15:26",
+     "why": "The Spirit “proceedeth from the Father”, the wording of the Creed kept without Filioque."
+    },
+    {
+     "ref": "2 Thessalonians 2:15",
+     "why": "“Hold the traditions which ye have been taught”: Holy Tradition."
+    },
+    {
+     "ref": "Luke 18:13",
+     "why": "The tax collector’s prayer, the root of the Jesus Prayer."
+    }
+   ],
+   "sayings": [
+    {
+     "text": "Christ is risen! Truly he is risen!",
+     "who": "The Paschal greeting, said from Easter to Ascension"
+    },
+    {
+     "text": "Lord Jesus Christ, Son of God, have mercy on me, a sinner.",
+     "who": "The Jesus Prayer"
+    },
+    {
+     "text": "Holy God, Holy Mighty, Holy Immortal, have mercy on us.",
+     "who": "The Trisagion, sung at every Liturgy"
+    },
+    {
+     "text": "He became man that we might become god.",
+     "who": "Saint Athanasius, On the Incarnation 54"
+    },
+    {
+     "text": "Acquire a peaceful spirit, and thousands around you will be saved.",
+     "who": "Saint Seraphim of Sarov"
+    }
+   ],
+   "service": "The main service is the Divine Liturgy, usually that of Saint John Chrysostom (Saint Basil’s is used ten times a year). It is almost entirely sung, often without instruments, and people traditionally stand. An icon screen (iconostasis) stands between the nave and the altar; candles are lit before icons and incense is used throughout. Communion is leavened bread and wine together, given from a spoon to Orthodox Christians who have fasted and prepared, often after confession. Vespers or the All-Night Vigil is served the evening before. Orthodox cross themselves from right to left.",
+   "days": [
+    {
+     "name": "Pascha (Easter)",
+     "when": "Spring, by the Julian reckoning (often a week or more after Western Easter)",
+     "about": "The Feast of Feasts, begun at midnight."
+    },
+    {
+     "name": "Great Lent",
+     "when": "The seven weeks before Pascha, from Clean Monday",
+     "about": "Strict fasting from meat, dairy, and often fish, wine and oil."
+    },
+    {
+     "name": "Nativity of Christ",
+     "when": "25 December (7 January on the old calendar)",
+     "about": "After a 40-day Nativity fast."
+    },
+    {
+     "name": "Theophany",
+     "when": "6 January (19 January on the old calendar)",
+     "about": "Christ’s baptism; the Great Blessing of Waters."
+    },
+    {
+     "name": "Sunday of Orthodoxy",
+     "when": "First Sunday of Great Lent",
+     "about": "Celebrates the return of icons to the churches in 843."
+    },
+    {
+     "name": "Dormition of the Mother of God",
+     "when": "15 August (28 August on the old calendar)",
+     "about": "After a two-week fast."
+    },
+    {
+     "name": "The Twelve Great Feasts",
+     "when": "Through the year",
+     "about": "Including the Annunciation (25 March), Transfiguration (6 August) and Exaltation of the Cross (14 September)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Orthodox Church in America: The Orthodox Faith",
+     "url": "https://www.oca.org/orthodoxy/the-orthodox-faith"
+    },
+    {
+     "title": "Greek Orthodox Archdiocese of America: Our Faith",
+     "url": "https://www.goarch.org/ourfaith"
+    },
+    {
+     "title": "Kallistos Ware, The Orthodox Church (Penguin, new edition 2015)",
+     "url": ""
+    },
+    {
+     "title": "Britannica: Schism of 1054",
+     "url": "https://www.britannica.com/event/Schism-of-1054"
+    }
+   ]
+  },
+  {
+   "id": "catholic",
+   "parent": "early",
+   "name": "Catholic Church",
+   "also": "Roman Catholic",
+   "year": "1054",
+   "short": "The Western Church, led by the Pope, Bishop of Rome.",
+   "split": "The same break of 1054 seen from the West: Rome and Constantinople excommunicated each other over the Pope’s authority, the Filioque in the Creed and other differences. Catholics see the Pope as the successor of Saint Peter, the visible head of the one Church.",
+   "summary": "The largest Christian church, with about 1.4 billion members. It is led by the Pope, the Bishop of Rome, with the bishops in communion with him. Besides the Latin (Roman) Church it includes 23 Eastern Catholic churches that keep their own rites. Its teaching is gathered in the Catechism of the Catholic Church (1992).",
+   "beliefs": [
+    "Scripture and Sacred Tradition together, taught by the Magisterium (the Pope and bishops).",
+    "The Pope is the successor of Peter; when he defines doctrine for the whole Church he is kept from error (First Vatican Council, 1870).",
+    "Seven sacraments: Baptism, Confirmation, the Eucharist, Confession, Anointing of the Sick, Holy Orders and Marriage.",
+    "Transubstantiation: the bread and wine truly become Christ’s body and blood.",
+    "Purgatory, prayer for the dead and the prayers of the saints.",
+    "Mary’s Immaculate Conception (1854) and Assumption (1950)."
+   ],
+   "works": [
+    {
+     "art": "christ-majesty-evangelists",
+     "why": "Christ in Majesty with the four Gospel symbols (England, about 1235)."
+    },
+    {
+     "art": "virgin-angels-spinello",
+     "why": "Virgin and Child with Angels by Spinello Aretino (Italy, 1405)."
+    },
+    {
+     "art": "spitzer-cross",
+     "why": "An enamel crucifix from Limoges (about 1190)."
+    },
+    {
+     "art": "pisa-crucifix",
+     "why": "A painted crucifix with the Passion (Pisa, about 1235)."
+    },
+    {
+     "art": "papal-cross",
+     "why": "The three-bar papal cross."
+    },
+    {
+     "art": "mitre-crozier",
+     "why": "A bishop’s mitre and crozier (shepherd’s staff)."
+    }
+   ],
+   "verses": [
+    {
+     "ref": "Matthew 16:18",
+     "why": "“Thou art Peter, and upon this rock I will build my church”: the papacy."
+    },
+    {
+     "ref": "John 21:17",
+     "why": "“Feed my sheep”: Christ entrusts his flock to Peter."
+    },
+    {
+     "ref": "John 6:53",
+     "why": "“Except ye eat the flesh of the Son of man”: the Eucharist."
+    },
+    {
+     "ref": "Luke 1:28",
+     "why": "“Hail, thou that art highly favoured”: the start of the Hail Mary."
+    },
+    {
+     "ref": "James 5:14",
+     "why": "Anointing of the sick."
+    },
+    {
+     "ref": "James 2:24",
+     "why": "Faith that works through love."
+    }
+   ],
+   "sayings": [
+    {
+     "text": "Hail Mary, full of grace, the Lord is with thee.",
+     "who": "The Hail Mary (Luke 1:28, 42)"
+    },
+    {
+     "text": "Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed.",
+     "who": "Said before Communion at Mass (from Matthew 8:8)"
+    },
+    {
+     "text": "You have made us for yourself, O Lord, and our heart is restless until it rests in you.",
+     "who": "Saint Augustine, Confessions 1.1"
+    },
+    {
+     "text": "Ad maiorem Dei gloriam: for the greater glory of God.",
+     "who": "Motto of the Jesuits"
+    }
+   ],
+   "service": "The main service is the Mass. The Liturgy of the Word has readings from the Old Testament, a Psalm, an Epistle and a Gospel (on a three-year cycle), a homily and the Creed. The Liturgy of the Eucharist follows: the priest consecrates the bread (an unleavened host) and wine, and Catholics who are prepared receive Communion. Catholics must attend Mass on Sundays (a Saturday evening Mass counts) and on holy days of obligation. Since the Second Vatican Council (1962–1965) Mass is usually in the local language; the older Latin Mass is still said in places. Catholics cross themselves from left to right, bless themselves with holy water and kneel or genuflect before the tabernacle.",
+   "days": [
+    {
+     "name": "Advent",
+     "when": "The four Sundays before Christmas",
+     "about": "Preparing for Christ’s coming."
+    },
+    {
+     "name": "Christmas",
+     "when": "25 December",
+     "about": "A season lasting to the Baptism of the Lord."
+    },
+    {
+     "name": "Ash Wednesday and Lent",
+     "when": "The 40 days before Easter",
+     "about": "Fasting, prayer and almsgiving; ashes on the forehead."
+    },
+    {
+     "name": "Holy Week and Easter",
+     "when": "Spring (Gregorian calendar)",
+     "about": "The Easter Vigil on Saturday night is the high point of the year."
+    },
+    {
+     "name": "Corpus Christi",
+     "when": "Thursday or Sunday after Trinity Sunday",
+     "about": "The Body and Blood of Christ, often with a procession."
+    },
+    {
+     "name": "Assumption of Mary",
+     "when": "15 August",
+     "about": "A holy day of obligation."
+    },
+    {
+     "name": "All Saints and All Souls",
+     "when": "1 and 2 November",
+     "about": "Honouring the saints, then praying for the dead."
+    },
+    {
+     "name": "Immaculate Conception",
+     "when": "8 December",
+     "about": "A holy day of obligation."
+    }
+   ],
+   "more": [
+    {
+     "name": "Latin (Roman) Church",
+     "year": "",
+     "note": "Most Catholics in the world."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Catechism of the Catholic Church (Vatican)",
+     "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+    },
+    {
+     "title": "United States Conference of Catholic Bishops",
+     "url": "https://www.usccb.org"
+    },
+    {
+     "title": "Britannica: Roman Catholicism",
+     "url": "https://www.britannica.com/topic/Roman-Catholicism"
+    }
+   ]
+  },
+  {
+   "id": "oldcath",
+   "parent": "catholic",
+   "name": "Old Catholic",
+   "year": "1870",
+   "short": "Rejected papal infallibility (1870).",
+   "split": "Catholics in Germany, Switzerland and Austria would not accept the First Vatican Council’s teaching that the Pope is infallible and has full authority over every diocese. They joined the Church of Utrecht in the Netherlands, which had been separate from Rome since 1724.",
+   "summary": "Small Catholic churches with bishops and the Mass, but without the Pope. They are in full communion with the Anglican Communion."
+  },
+  {
+   "id": "lutheran",
+   "parent": "catholic",
+   "name": "Lutheran",
+   "year": "1517",
+   "short": "Martin Luther and the Reformation (1517).",
+   "split": "On 31 October 1517 Martin Luther, a monk and professor at Wittenberg, posted the Ninety-five Theses against the sale of indulgences. The argument grew into a dispute about how a sinner is made right with God and about the authority of the Pope. Luther was excommunicated by Pope Leo X in January 1521 and refused to recant at the Diet of Worms that April. The Lutheran faith was set out in the Augsburg Confession (1530).",
+   "summary": "The churches of the Reformation that follow Luther’s teaching, gathered in the Book of Concord (1580). There are about 75 million Lutherans, many in Germany, Scandinavia, the United States, Ethiopia and Tanzania. They keep much of the old Western liturgy and church year.",
+   "beliefs": [
+    "By grace alone, through faith alone, on the authority of Scripture alone: Christ alone saves.",
+    "Law and Gospel: God’s law shows our sin; the Gospel gives forgiveness in Christ.",
+    "Two sacraments: Baptism (infants too) and the Lord’s Supper.",
+    "Christ’s body and blood are truly present “in, with and under” the bread and wine.",
+    "The priesthood of all believers.",
+    "Simul justus et peccator: a Christian is at once righteous and a sinner."
+   ],
+   "works": [
+    {
+     "art": "latin-cross",
+     "why": "The plain cross, often with Christ’s body (a crucifix) in Lutheran churches."
+    }
+   ],
+   "worksNote": "Still to find (public domain): the Luther Rose seal and Lucas Cranach’s altarpiece in Wittenberg.",
+   "verses": [
+    {
+     "ref": "Romans 1:17",
+     "why": "“The just shall live by faith”: the verse that changed Luther."
+    },
+    {
+     "ref": "Romans 3:28",
+     "why": "Justified by faith without the deeds of the law."
+    },
+    {
+     "ref": "Ephesians 2:8",
+     "why": "“By grace are ye saved through faith… it is the gift of God.”"
+    },
+    {
+     "ref": "Galatians 2:16",
+     "why": "Not justified by the works of the law."
+    },
+    {
+     "ref": "Matthew 26:26",
+     "why": "“This is my body”: the real presence."
+    },
+    {
+     "ref": "1 Peter 2:9",
+     "why": "“A royal priesthood”: the priesthood of all believers."
+    }
+   ],
+   "sayings": [
+    {
+     "text": "A mighty fortress is our God, a bulwark never failing.",
+     "who": "Luther’s hymn “Ein feste Burg” (about 1529), on Psalm 46"
+    },
+    {
+     "text": "Here I stand. I can do no other. God help me. Amen.",
+     "who": "Attributed to Luther at the Diet of Worms, 1521"
+    },
+    {
+     "text": "This is most certainly true.",
+     "who": "The refrain of Luther’s Small Catechism (1529)"
+    }
+   ],
+   "service": "The Divine Service keeps the shape of the old Western Mass (Kyrie, Gloria, readings, sermon, Creed and the Lord’s Supper), but in the people’s own language, as in Luther’s German Mass of 1526. Congregational hymn singing is central; the chorales of Luther and Bach come from this tradition. Many Lutheran churches celebrate Communion every Sunday; pastors wear vestments and follow the church year and its colours.",
+   "days": [
+    {
+     "name": "Reformation Day",
+     "when": "31 October",
+     "about": "Remembers Luther’s Ninety-five Theses (1517)."
+    },
+    {
+     "name": "Advent and Christmas",
+     "when": "December",
+     "about": "The church year begins with Advent."
+    },
+    {
+     "name": "Ash Wednesday, Lent and Holy Week",
+     "when": "The 40 days before Easter",
+     "about": ""
+    },
+    {
+     "name": "Easter and Pentecost",
+     "when": "Spring",
+     "about": ""
+    },
+    {
+     "name": "Presentation of the Augsburg Confession",
+     "when": "25 June",
+     "about": "Kept in some Lutheran calendars."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Book of Concord",
+     "url": "https://bookofconcord.org"
+    },
+    {
+     "title": "Lutheran Church–Missouri Synod: Beliefs",
+     "url": "https://www.lcms.org/about/beliefs"
+    },
+    {
+     "title": "Lutheran World Federation",
+     "url": "https://lutheranworld.org"
+    },
+    {
+     "title": "Britannica: Lutheranism",
+     "url": "https://www.britannica.com/topic/Lutheranism"
+    }
+   ]
+  },
+  {
+   "id": "reformed",
+   "parent": "catholic",
+   "name": "Reformed",
+   "also": "Calvinist",
+   "year": "1519",
+   "short": "Zwingli in Zurich (1519) and Calvin in Geneva (1536).",
+   "split": "Huldrych Zwingli began reforming the church in Zurich in 1519, and John Calvin led the reform of Geneva from 1536. They went further than Luther in removing images and ceremonies, and differed from him on the Lord’s Supper.",
+   "summary": "The churches that follow Calvin and the Reformed confessions (the Heidelberg Catechism, the Westminster Confession). They stress God’s sovereignty and grace and worship simply, centred on preaching."
+  },
+  {
+   "id": "presbyterian",
+   "parent": "reformed",
+   "name": "Presbyterian",
+   "year": "1560",
+   "short": "John Knox and the Scottish Reformation (1560).",
+   "split": "The Reformed faith in Scotland, led by John Knox, governed by elders (presbyters) instead of bishops.",
+   "summary": "Reformed churches of Scotland, Northern Ireland and the English-speaking world, following the Westminster Confession (1646)."
+  },
+  {
+   "id": "restoration",
+   "parent": "presbyterian",
+   "name": "Restoration Movement",
+   "also": "Stone-Campbell",
+   "year": "1832",
+   "short": "Back to the New Testament church, no creeds but Christ.",
+   "split": "Barton W. Stone and Thomas and Alexander Campbell, all Presbyterians at first, left to restore the church of the New Testament without creeds or denominations. Their followers joined in 1832.",
+   "summary": "Churches that call themselves simply Christians or Churches of Christ, with weekly Communion and baptism of believers by immersion."
+  },
+  {
+   "id": "contreformed",
+   "parent": "reformed",
+   "name": "Continental Reformed",
+   "year": "1536",
+   "short": "Reformed churches of Switzerland, the Netherlands, Hungary and France.",
+   "summary": "The Reformed churches of mainland Europe and their daughter churches, following the Heidelberg Catechism (1563) and the Canons of Dort (1619)."
+  },
+  {
+   "id": "anabaptist",
+   "parent": "reformed",
+   "name": "Anabaptist",
+   "year": "1525",
+   "short": "Baptism for believers only (Zurich, 1525).",
+   "split": "Conrad Grebel and Felix Manz, followers of Zwingli, believed only those who confess faith should be baptized. In January 1525 they baptized each other in Zurich and were persecuted by Catholics and Protestants alike.",
+   "summary": "Churches of believers’ baptism, discipleship, non-violence and a simple life apart from the world."
+  },
+  {
+   "id": "anglican",
+   "parent": "catholic",
+   "name": "Anglican",
+   "also": "Church of England, Episcopal",
+   "year": "1534",
+   "short": "The Church of England breaks with Rome (1534).",
+   "split": "In 1534 the Act of Supremacy made King Henry VIII head of the Church of England after the Pope refused to annul his marriage. Under Edward VI and Elizabeth I it became Protestant in doctrine (the Thirty-nine Articles) while keeping bishops and a set liturgy (the Book of Common Prayer).",
+   "summary": "The Church of England and the churches that grew from it around the world, about 85 million people in the Anglican Communion.",
+   "more": [
+    {
+     "name": "Church of England",
+     "year": "1534",
+     "note": ""
+    },
+    {
+     "name": "Church of Nigeria",
+     "year": "",
+     "note": ""
+    },
+    {
+     "name": "Church of Uganda",
+     "year": "",
+     "note": ""
+    },
+    {
+     "name": "Anglican Church of Australia",
+     "year": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "baptist",
+   "parent": "anglican",
+   "name": "Baptist",
+   "year": "1609",
+   "short": "English Separatists baptizing believers (1609).",
+   "split": "John Smyth and Thomas Helwys, English Separatists who had left the Church of England, began baptizing believers in Amsterdam in 1609. Helwys brought the first Baptist church back to England in 1612.",
+   "summary": "Churches of believers’ baptism by immersion, the authority of the Bible and the freedom of each local congregation. They are the largest Protestant family in the United States."
+  },
+  {
+   "id": "quaker",
+   "parent": "anglican",
+   "name": "Quakers",
+   "also": "Religious Society of Friends",
+   "year": "1650s",
+   "end": true,
+   "short": "George Fox and the Inner Light (1650s).",
+   "split": "George Fox left the Church of England teaching that Christ speaks directly to each believer, without clergy or sacraments.",
+   "summary": "Known for silent worship, plain speech, peace and social reform.",
+   "more": [
+    {
+     "name": "Friends United Meeting",
+     "year": "1902",
+     "note": ""
+    },
+    {
+     "name": "Evangelical Friends Church",
+     "year": "1965",
+     "note": ""
+    },
+    {
+     "name": "Conservative Friends",
+     "year": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "methodist",
+   "parent": "anglican",
+   "name": "Methodist",
+   "year": "1784",
+   "short": "John and Charles Wesley’s revival.",
+   "split": "John and Charles Wesley led a revival inside the Church of England from 1738–1739. After the American Revolution, Wesley ordained ministers for America and the Methodist Episcopal Church was founded at the Christmas Conference of 1784.",
+   "summary": "Churches of the Wesleyan revival, known for heartfelt faith, holy living, hymn singing and care for the poor."
+  },
+  {
+   "id": "holiness",
+   "parent": "methodist",
+   "name": "Holiness movement",
+   "year": "1860s",
+   "short": "A second blessing of entire sanctification.",
+   "split": "Methodists who stressed Wesley’s teaching of Christian perfection, a second work of grace after conversion, formed their own churches in the late 1800s.",
+   "summary": "Churches devoted to holy living and revival.",
+   "more": [
+    {
+     "name": "Church of God (Anderson, Indiana)",
+     "year": "1881",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pentecostal",
+   "parent": "holiness",
+   "name": "Pentecostal",
+   "year": "1906",
+   "short": "The Azusa Street Revival (1906).",
+   "split": "Out of the Holiness movement came the teaching that the baptism in the Holy Spirit is shown by speaking in tongues (Charles Parham, 1901). The Azusa Street Revival in Los Angeles (1906), led by William J. Seymour, spread it around the world.",
+   "summary": "Churches of the gifts of the Spirit (Acts 2), lively worship and healing; with the later charismatic movement, now hundreds of millions worldwide."
+  },
+  {
+   "id": "assyrian",
+   "parent": "east",
+   "name": "Assyrian Church of the East",
+   "year": "",
+   "short": "The main continuing Church of the East.",
+   "split": "The direct continuation of the ancient Church of the East.",
+   "summary": "Led by its Catholicos-Patriarch, now based in Erbil, Iraq, with many members in the wider world after persecution and emigration. Its liturgy, in Syriac, includes the Anaphora of Addai and Mari, one of the oldest Eucharistic prayers."
+  },
+  {
+   "id": "ancienteast",
+   "parent": "assyrian",
+   "name": "Ancient Church of the East",
+   "year": "1968",
+   "end": true,
+   "short": "Split over the calendar and the patriarch’s succession.",
+   "split": "In 1968 a group objected to the change to the Gregorian calendar and to the patriarch’s office passing from uncle to nephew, and chose its own patriarch in Baghdad.",
+   "summary": "A small church in Iraq and abroad that keeps the old Julian calendar."
+  },
+  {
+   "id": "chaldean",
+   "parent": "east",
+   "name": "Chaldean Catholic Church",
+   "year": "1553",
+   "end": true,
+   "short": "Members who joined in union with Rome.",
+   "split": "In 1553 a group of bishops of the Church of the East chose their own patriarch and entered communion with the Pope; the union became lasting in 1830.",
+   "summary": "An Eastern Catholic church, mostly in Iraq and among Iraqi Christians abroad, which keeps the East Syriac liturgy."
+  },
+  {
+   "id": "coptic",
+   "parent": "oriental",
+   "name": "Coptic Orthodox Church",
+   "year": "",
+   "short": "The church of Egypt, founded by Saint Mark.",
+   "split": "Kept the faith of Saint Cyril of Alexandria and did not accept Chalcedon (451).",
+   "summary": "The largest Christian church of the Middle East, led by the Pope of Alexandria. It is known for its monks (Saint Anthony the Great began Christian monasticism in Egypt), long fasts and its martyrs."
+  },
+  {
+   "id": "ethiopian",
+   "parent": "coptic",
+   "name": "Ethiopian Orthodox Tewahedo Church",
+   "year": "1959",
+   "short": "Its own patriarch from 1959, after 1,600 years under Alexandria.",
+   "split": "Ethiopia received the faith in the 300s through Saint Frumentius, made bishop by Saint Athanasius of Alexandria. For centuries its head bishop was an Egyptian monk sent from Alexandria; in 1959 it received its own Patriarch.",
+   "summary": "One of the oldest churches in the world. Its Bible has the largest canon of any church, including 1 Enoch and Jubilees. Known for its rock-hewn churches at Lalibela, a copy of the Ark of the Covenant (tabot) on every altar, and many fasting days."
+  },
+  {
+   "id": "eritrean",
+   "parent": "ethiopian",
+   "name": "Eritrean Orthodox Tewahedo Church",
+   "year": "1993",
+   "end": true,
+   "short": "Self-governing after Eritrea’s independence.",
+   "split": "When Eritrea became independent of Ethiopia in 1993, its church became self-governing, with the blessing of the Coptic Church; its first patriarch was enthroned in 1998.",
+   "summary": "Shares the faith, Ge’ez liturgy and traditions of the Ethiopian Church."
+  },
+  {
+   "id": "syriac",
+   "parent": "oriental",
+   "name": "Syriac Orthodox Church",
+   "year": "",
+   "short": "The Syriac-speaking church of Antioch.",
+   "split": "Did not accept Chalcedon (451); its separate line of bishops was built up by Jacob Baradaeus in the 500s.",
+   "summary": "Led by the Patriarch of Antioch, now in Damascus. It worships in Syriac, close to the Aramaic Jesus spoke."
+  },
+  {
+   "id": "malankara",
+   "parent": "syriac",
+   "name": "Malankara Orthodox Syrian Church",
+   "year": "1912",
+   "end": true,
+   "short": "The Saint Thomas Christians of India.",
+   "split": "The ancient Christians of Kerala, who trace their faith to Saint Thomas the Apostle, received Syriac Orthodox bishops from 1665. In 1912 a catholicos was set up in India; one part (the Malankara Orthodox) is self-governing, while another (the Jacobite Syrian Church) stays under the Patriarch of Antioch.",
+   "summary": "A large church in Kerala, India, using the West Syriac liturgy.",
+   "more": [
+    {
+     "name": "Jacobite Syrian Christian Church",
+     "year": "",
+     "note": "Stays under the Syriac Patriarch of Antioch."
+    }
+   ]
+  },
+  {
+   "id": "armenian",
+   "parent": "oriental",
+   "name": "Armenian Apostolic Church",
+   "year": "301",
+   "end": true,
+   "short": "Armenia, the first nation to become Christian.",
+   "split": "King Tiridates III was baptized by Saint Gregory the Illuminator around 301. The Armenian Church did not accept Chalcedon.",
+   "summary": "The national church of Armenia, led by the Catholicos of All Armenians at Etchmiadzin. Its alphabet was made by Saint Mesrop Mashtots around 405 so the Bible could be translated."
+  },
+  {
+   "id": "constantinople",
+   "parent": "orthodox",
+   "name": "Ecumenical Patriarchate of Constantinople",
+   "year": "",
+   "short": "First among equals of the Orthodox churches.",
+   "split": "The ancient see of Constantinople (Istanbul), the second Rome.",
+   "summary": "The Ecumenical Patriarch has a primacy of honour among Orthodox bishops. Under him are Greeks in Turkey, Crete and the Dodecanese, and many dioceses abroad.",
+   "more": [
+    {
+     "name": "Greek Orthodox Archdiocese of America",
+     "year": "1922",
+     "note": ""
+    },
+    {
+     "name": "Orthodox Church of Ukraine",
+     "year": "2019",
+     "note": "Recognised by Constantinople, not by Moscow."
+    }
+   ]
+  },
+  {
+   "id": "greece",
+   "parent": "constantinople",
+   "name": "Church of Greece",
+   "year": "1850",
+   "end": true,
+   "short": "Self-governing since 1850.",
+   "split": "After Greek independence it declared itself self-governing in 1833; Constantinople recognised it in 1850.",
+   "summary": "The national church of Greece, led by the Archbishop of Athens.",
+   "more": [
+    {
+     "name": "Church of Cyprus",
+     "year": "431",
+     "note": "Self-governing since the Council of Ephesus."
+    }
+   ]
+  },
+  {
+   "id": "russian",
+   "parent": "orthodox",
+   "name": "Russian Orthodox Church",
+   "year": "1589",
+   "short": "The largest Orthodox church; a patriarchate since 1589.",
+   "split": "The Rus’ were baptized under Prince Vladimir of Kyiv in 988. The Russian Church chose its own head from 1448 and became a patriarchate in 1589.",
+   "summary": "Led by the Patriarch of Moscow. Known for its icons, onion-domed churches, monasteries and saints such as Sergius of Radonezh and Seraphim of Sarov.",
+   "more": [
+    {
+     "name": "Russian Orthodox Church Outside Russia",
+     "year": "1920",
+     "note": "Formed by exiles after the Revolution; reunited with Moscow in 2007."
+    }
+   ]
+  },
+  {
+   "id": "oldbelievers",
+   "parent": "russian",
+   "name": "Old Believers",
+   "year": "1666",
+   "end": true,
+   "short": "Refused Patriarch Nikon’s changes.",
+   "split": "Patriarch Nikon changed Russian services to match the Greek books, for example crossing with three fingers instead of two. Those who refused were condemned at the Council of 1666–1667 and persecuted.",
+   "summary": "Keep the older Russian rites, icons and two-fingered sign of the cross.",
+   "more": [
+    {
+     "name": "Priestly Old Believers",
+     "year": "1846",
+     "note": "With their own bishops (the Belaya Krinitsa line)."
+    },
+    {
+     "name": "Priestless Old Believers",
+     "year": "",
+     "note": "Without priests or bishops."
+    }
+   ]
+  },
+  {
+   "id": "oca",
+   "parent": "russian",
+   "name": "Orthodox Church in America",
+   "year": "1970",
+   "end": true,
+   "short": "Made self-governing by Moscow in 1970.",
+   "split": "Grew from the Russian mission to Alaska (1794). The Russian Church made it self-governing in 1970.",
+   "summary": "An English-speaking Orthodox church in the United States and Canada. Saints include Herman of Alaska and Tikhon of Moscow."
+  },
+  {
+   "id": "serbian",
+   "parent": "orthodox",
+   "name": "Serbian Orthodox Church",
+   "year": "1219",
+   "end": true,
+   "short": "Self-governing since Saint Sava (1219).",
+   "split": "Saint Sava received self-government for the Serbian Church from the Patriarch in Nicaea in 1219; it became a patriarchate in 1346.",
+   "summary": "The national church of Serbia and of Serbs abroad, led by the Patriarch of Belgrade."
+  },
+  {
+   "id": "romanian",
+   "parent": "orthodox",
+   "name": "Romanian Orthodox Church",
+   "year": "1885",
+   "end": true,
+   "short": "Self-governing since 1885.",
+   "split": "Recognised as self-governing by Constantinople in 1885; a patriarchate since 1925.",
+   "summary": "The second-largest Orthodox church, and the only large one in a Latin-language nation. Known for its painted monasteries."
+  },
+  {
+   "id": "bulgarian",
+   "parent": "orthodox",
+   "name": "Bulgarian Orthodox Church",
+   "year": "927",
+   "end": true,
+   "short": "The first Slavic patriarchate (927).",
+   "split": "Bulgaria became Christian under Tsar Boris in 864; its church was a patriarchate from 927. After centuries under Constantinople it became an exarchate in 1870 and a patriarchate again in 1953.",
+   "summary": "The church where the Slavonic liturgy and Cyrillic letters, from the disciples of Saints Cyril and Methodius, first took root."
+  },
+  {
+   "id": "georgian",
+   "parent": "orthodox",
+   "name": "Georgian Orthodox Church",
+   "year": "",
+   "end": true,
+   "short": "Georgia, converted by Saint Nino.",
+   "split": "Georgia became Christian around 337 through Saint Nino. Its church has had its own head, the Catholicos-Patriarch, since early times.",
+   "summary": "The national church of Georgia, with its own ancient script and chant."
+  },
+  {
+   "id": "antiochian",
+   "parent": "orthodox",
+   "name": "Antiochian Orthodox",
+   "year": "",
+   "end": true,
+   "short": "The Patriarchate of Antioch, where believers were first called Christians.",
+   "split": "The ancient see of Antioch (Acts 11:26), now based in Damascus.",
+   "summary": "Arabic-speaking Orthodox of Syria and Lebanon, with many converts in America through its Antiochian Orthodox Archdiocese of North America."
+  },
+  {
+   "id": "eastcath",
+   "parent": "catholic",
+   "name": "Eastern Catholic churches",
+   "year": "1500s–1700s",
+   "end": true,
+   "short": "Eastern churches in union with the Pope.",
+   "split": "Groups from Eastern churches entered communion with Rome while keeping their own liturgy, married priests and customs, for example at the Union of Brest (1596).",
+   "summary": "23 churches in full communion with the Pope, each with its own rite.",
+   "more": [
+    {
+     "name": "Ukrainian Greek Catholic Church",
+     "year": "1596",
+     "note": "Union of Brest; Byzantine rite."
+    },
+    {
+     "name": "Maronite Church",
+     "year": "",
+     "note": "Lebanon; never separated from Rome."
+    },
+    {
+     "name": "Melkite Greek Catholic Church",
+     "year": "1724",
+     "note": ""
+    },
+    {
+     "name": "Syro-Malabar Church",
+     "year": "",
+     "note": "India."
+    },
+    {
+     "name": "Ruthenian Greek Catholic Church",
+     "year": "1646",
+     "note": "Union of Uzhhorod."
+    },
+    {
+     "name": "Chaldean Catholic Church",
+     "year": "1553",
+     "note": "Also in the Church of the East branch."
+    }
+   ]
+  },
+  {
+   "id": "utrecht",
+   "parent": "oldcath",
+   "name": "Union of Utrecht",
+   "year": "1889",
+   "end": true,
+   "short": "The Old Catholic churches of Europe.",
+   "split": "The Old Catholic churches of the Netherlands, Germany and Switzerland joined together in 1889.",
+   "summary": "Catholic worship and bishops without the Pope; in full communion with the Anglicans since 1931."
+  },
+  {
+   "id": "pncc",
+   "parent": "oldcath",
+   "name": "Polish National Catholic Church",
+   "year": "1897",
+   "end": true,
+   "short": "Polish Americans in Scranton, Pennsylvania.",
+   "split": "Polish immigrants led by Father Francis Hodur wanted a say in their parishes and broke with the local bishop in 1897.",
+   "summary": "A small Catholic church in the United States and Poland."
+  },
+  {
+   "id": "nordiclu",
+   "parent": "lutheran",
+   "name": "Nordic Lutheran churches",
+   "year": "1527–1536",
+   "end": true,
+   "short": "The national churches of Scandinavia.",
+   "split": "Sweden broke with Rome at Västerås in 1527 and Denmark-Norway in 1536, becoming Lutheran national churches.",
+   "summary": "Among the largest Lutheran churches; Sweden kept its bishops in line from before the Reformation.",
+   "more": [
+    {
+     "name": "Church of Sweden",
+     "year": "1527",
+     "note": ""
+    },
+    {
+     "name": "Church of Denmark",
+     "year": "1536",
+     "note": ""
+    },
+    {
+     "name": "Church of Norway",
+     "year": "1537",
+     "note": ""
+    },
+    {
+     "name": "Evangelical Lutheran Church of Finland",
+     "year": "",
+     "note": ""
+    },
+    {
+     "name": "Church of Iceland",
+     "year": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "germanlu",
+   "parent": "lutheran",
+   "name": "Lutheran churches in Germany",
+   "year": "1530",
+   "end": true,
+   "short": "The churches of Luther’s homeland.",
+   "split": "The German princes who signed the Augsburg Confession (1530) made their lands Lutheran.",
+   "summary": "Today most are joined with Reformed churches in the Evangelical Church in Germany (EKD, 1945); a smaller confessional church is the SELK."
+  },
+  {
+   "id": "lcms",
+   "parent": "lutheran",
+   "name": "Lutheran Church–Missouri Synod",
+   "year": "1847",
+   "end": true,
+   "short": "Confessional Lutherans in the United States.",
+   "split": "Founded in 1847 by Saxon and other German immigrants who held strictly to the Book of Concord.",
+   "summary": "About 1.7 million members; known for its schools, the Concordia colleges and seminaries, and its hymnals."
+  },
+  {
+   "id": "wels",
+   "parent": "lutheran",
+   "name": "Wisconsin Evangelical Lutheran Synod",
+   "year": "1850",
+   "end": true,
+   "short": "Confessional Lutherans in the United States.",
+   "split": "Founded in Milwaukee in 1850 by German immigrants.",
+   "summary": "A conservative Lutheran church that holds strictly to the Book of Concord."
+  },
+  {
+   "id": "elca",
+   "parent": "lutheran",
+   "name": "Evangelical Lutheran Church in America",
+   "year": "1988",
+   "end": true,
+   "short": "The largest Lutheran body in the United States.",
+   "split": "Formed in 1988 when three American Lutheran churches merged.",
+   "summary": "A mainline Lutheran church, in full communion with the Episcopal Church and several Reformed churches.",
+   "more": [
+    {
+     "name": "Lutheran Congregations in Mission for Christ",
+     "year": "2001",
+     "note": "Left the ELCA."
+    }
+   ]
+  },
+  {
+   "id": "nalc",
+   "parent": "elca",
+   "name": "North American Lutheran Church",
+   "year": "2010",
+   "end": true,
+   "short": "Left the ELCA in 2010.",
+   "split": "Formed by congregations that left the ELCA after its 2009 decisions on marriage and ministry.",
+   "summary": "A smaller Lutheran church in the United States and Canada."
+  },
+  {
+   "id": "afrlu",
+   "parent": "lutheran",
+   "name": "Lutheran churches of Africa",
+   "year": "1959",
+   "end": true,
+   "short": "Some of the largest Lutheran churches today.",
+   "split": "Grew from Lutheran missions; became independent churches in the mid-1900s.",
+   "summary": "Ethiopia’s Mekane Yesus Church and the Lutheran church in Tanzania are each among the largest Lutheran churches in the world.",
+   "more": [
+    {
+     "name": "Ethiopian Evangelical Church Mekane Yesus",
+     "year": "1959",
+     "note": ""
+    },
+    {
+     "name": "Evangelical Lutheran Church in Tanzania",
+     "year": "1963",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "kirk",
+   "parent": "presbyterian",
+   "name": "Church of Scotland",
+   "year": "1560",
+   "end": true,
+   "short": "The Kirk, the national church of Scotland.",
+   "split": "The Scottish Parliament adopted the Reformed faith in 1560 under John Knox.",
+   "summary": "The mother church of Presbyterianism.",
+   "more": [
+    {
+     "name": "Free Church of Scotland",
+     "year": "1843",
+     "note": "The Disruption, over who appoints ministers."
+    }
+   ]
+  },
+  {
+   "id": "pcusa",
+   "parent": "presbyterian",
+   "name": "Presbyterian Church (USA)",
+   "year": "1983",
+   "end": true,
+   "short": "The largest Presbyterian church in the United States.",
+   "split": "Formed in 1983 by the reunion of the northern and southern Presbyterian churches, divided since the Civil War.",
+   "summary": "A mainline Presbyterian church.",
+   "more": [
+    {
+     "name": "ECO: A Covenant Order of Evangelical Presbyterians",
+     "year": "2012",
+     "note": "Left the PC(USA)."
+    }
+   ]
+  },
+  {
+   "id": "pca",
+   "parent": "presbyterian",
+   "name": "Presbyterian Church in America",
+   "year": "1973",
+   "end": true,
+   "short": "Conservative Presbyterians.",
+   "split": "Formed in 1973 by congregations that left the southern Presbyterian church over the authority of Scripture.",
+   "summary": "A conservative Presbyterian church holding to the Westminster Standards."
+  },
+  {
+   "id": "opc",
+   "parent": "presbyterian",
+   "name": "Orthodox Presbyterian Church",
+   "year": "1936",
+   "end": true,
+   "short": "Founded by J. Gresham Machen.",
+   "split": "Formed in 1936 when J. Gresham Machen and others left the northern Presbyterian church over liberal theology.",
+   "summary": "A small conservative Presbyterian church."
+  },
+  {
+   "id": "coc",
+   "parent": "restoration",
+   "name": "Churches of Christ",
+   "year": "1906",
+   "end": true,
+   "short": "Sing without instruments.",
+   "split": "Congregations that rejected instruments in worship and mission societies separated from the Disciples; listed apart in 1906.",
+   "summary": "Independent congregations with weekly Communion, a cappella singing and baptism by immersion."
+  },
+  {
+   "id": "disciples",
+   "parent": "restoration",
+   "name": "Christian Church (Disciples of Christ)",
+   "year": "1968",
+   "end": true,
+   "short": "The mainline branch of the movement.",
+   "split": "The cooperative wing of the movement, which organised as a denomination in 1968.",
+   "summary": "A mainline church with weekly Communion and an open table."
+  },
+  {
+   "id": "indcc",
+   "parent": "disciples",
+   "name": "Independent Christian Churches",
+   "year": "1927–1971",
+   "end": true,
+   "short": "Conservative congregations that left the Disciples.",
+   "split": "Congregations that kept instruments but objected to liberal theology and to the 1968 restructuring left the Disciples between 1927 and 1971.",
+   "summary": "Independent, mostly evangelical congregations; many large community churches come from here."
+  },
+  {
+   "id": "dutchref",
+   "parent": "contreformed",
+   "name": "Dutch Reformed Church",
+   "year": "1571",
+   "end": true,
+   "short": "The Reformed church of the Netherlands.",
+   "split": "Organised at the Synod of Emden in 1571; its doctrine was settled at the Synod of Dort (1618–1619).",
+   "summary": "Joined with others in the Protestant Church in the Netherlands (2004)."
+  },
+  {
+   "id": "rca",
+   "parent": "dutchref",
+   "name": "Reformed Church in America",
+   "year": "1628",
+   "end": true,
+   "short": "The oldest Protestant church in North America with a continuous ministry.",
+   "split": "Founded in New Amsterdam (New York) in 1628 by Dutch settlers.",
+   "summary": "A mainline Reformed church."
+  },
+  {
+   "id": "crc",
+   "parent": "rca",
+   "name": "Christian Reformed Church",
+   "year": "1857",
+   "end": true,
+   "short": "Dutch immigrants in Michigan.",
+   "split": "Left the Reformed Church in America in 1857, wanting stricter Reformed doctrine and worship.",
+   "summary": "Based in Grand Rapids, Michigan; known for Calvin University.",
+   "more": [
+    {
+     "name": "United Reformed Churches in North America",
+     "year": "1996",
+     "note": "Left the CRC."
+    }
+   ]
+  },
+  {
+   "id": "huguenot",
+   "parent": "contreformed",
+   "name": "French Reformed (Huguenots)",
+   "year": "1559",
+   "end": true,
+   "short": "The persecuted Protestants of France.",
+   "split": "Organised their first national synod in Paris in 1559. Persecuted after 1685, many fled abroad.",
+   "summary": "Today part of the United Protestant Church of France."
+  },
+  {
+   "id": "hungref",
+   "parent": "contreformed",
+   "name": "Hungarian Reformed Church",
+   "year": "1567",
+   "end": true,
+   "short": "Reformed Christians of Hungary.",
+   "split": "Adopted the Second Helvetic Confession at Debrecen in 1567.",
+   "summary": "The second-largest church in Hungary."
+  },
+  {
+   "id": "mennonite",
+   "parent": "anabaptist",
+   "name": "Mennonites",
+   "year": "1536",
+   "short": "Followers of Menno Simons.",
+   "split": "Menno Simons, a Dutch priest, joined the Anabaptists in 1536 and gathered the scattered believers.",
+   "summary": "Churches of peace and service.",
+   "more": [
+    {
+     "name": "Mennonite Church USA",
+     "year": "2002",
+     "note": ""
+    },
+    {
+     "name": "Mennonite Brethren",
+     "year": "1860",
+     "note": ""
+    },
+    {
+     "name": "Old Order Mennonites",
+     "year": "1872",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "amish",
+   "parent": "mennonite",
+   "name": "Amish",
+   "year": "1693",
+   "end": true,
+   "short": "Jakob Ammann’s stricter split.",
+   "split": "Jakob Ammann called for stricter discipline, including shunning, and separated from the Swiss Mennonites in 1693.",
+   "summary": "Known for plain dress, horse and buggy and worship in homes.",
+   "more": [
+    {
+     "name": "Old Order Amish",
+     "year": "",
+     "note": ""
+    },
+    {
+     "name": "Beachy Amish",
+     "year": "1927",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "hutterite",
+   "parent": "anabaptist",
+   "name": "Hutterites",
+   "year": "1528",
+   "end": true,
+   "short": "Living with all goods in common.",
+   "split": "Anabaptists in Moravia began sharing all their goods (Acts 2:44); Jakob Hutter led them from 1533.",
+   "summary": "Live in farming colonies, mostly in Canada and the northern United States."
+  },
+  {
+   "id": "brethren",
+   "parent": "anabaptist",
+   "name": "Church of the Brethren",
+   "year": "1708",
+   "end": true,
+   "short": "Schwarzenau, Germany.",
+   "split": "Alexander Mack and seven others baptized each other in the Eder River at Schwarzenau in 1708, joining Pietism with Anabaptism.",
+   "summary": "A peace church known for love feasts and foot-washing."
+  },
+  {
+   "id": "episcopal",
+   "parent": "anglican",
+   "name": "Episcopal Church (USA)",
+   "year": "1789",
+   "short": "The Anglican church of the United States.",
+   "split": "After the American Revolution, American Anglicans organised their own church in 1789; Samuel Seabury was consecrated their first bishop in Scotland in 1784.",
+   "summary": "A mainline church in the Anglican Communion."
+  },
+  {
+   "id": "acna",
+   "parent": "episcopal",
+   "name": "Anglican Church in North America",
+   "year": "2009",
+   "end": true,
+   "short": "Conservative Anglicans who left the Episcopal Church.",
+   "split": "Formed in 2009 by Anglicans who left the Episcopal Church and the Anglican Church of Canada over Scripture and teaching on marriage.",
+   "summary": "Recognised by many African and other Anglican provinces."
+  },
+  {
+   "id": "partbapt",
+   "parent": "baptist",
+   "name": "Reformed Baptists",
+   "year": "1638",
+   "end": true,
+   "short": "Particular Baptists holding Reformed doctrine.",
+   "split": "Particular (Calvinist) Baptists formed in London in the 1630s; their faith is set out in the Second London Baptist Confession (1689).",
+   "summary": "Baptists who hold the Reformed doctrines of grace; Charles Spurgeon was one."
+  },
+  {
+   "id": "fwb",
+   "parent": "baptist",
+   "name": "Free Will Baptists",
+   "year": "1727",
+   "end": true,
+   "short": "General (Arminian) Baptists in America.",
+   "split": "Paul Palmer founded the first Free Will Baptist church in North Carolina in 1727.",
+   "summary": "Baptists who teach that Christ died for all and that believers can fall away."
+  },
+  {
+   "id": "abc",
+   "parent": "baptist",
+   "name": "American Baptist Churches USA",
+   "year": "1907",
+   "end": true,
+   "short": "The northern Baptists.",
+   "split": "Northern Baptists organised as the Northern Baptist Convention in 1907; renamed in 1972.",
+   "summary": "A mainline Baptist church."
+  },
+  {
+   "id": "sbc",
+   "parent": "baptist",
+   "name": "Southern Baptist Convention",
+   "year": "1845",
+   "end": true,
+   "short": "The largest Protestant body in the United States.",
+   "split": "Southern Baptists separated from the northern Baptists in 1845 over the mission board’s refusal to appoint slaveholders; the SBC apologised for its defence of slavery in 1995.",
+   "summary": "Known for missions (the International Mission Board) and the Baptist Faith and Message (2000)."
+  },
+  {
+   "id": "nbc",
+   "parent": "baptist",
+   "name": "National Baptist Convention",
+   "year": "1895",
+   "end": true,
+   "short": "The largest African American Baptist church.",
+   "split": "African American Baptists formed their own national convention in 1895.",
+   "summary": "The church of many leaders of the civil-rights movement.",
+   "more": [
+    {
+     "name": "Progressive National Baptist Convention",
+     "year": "1961",
+     "note": "Martin Luther King Jr.’s church body."
+    }
+   ]
+  },
+  {
+   "id": "ifb",
+   "parent": "baptist",
+   "name": "Independent Fundamental Baptists",
+   "year": "1900s",
+   "end": true,
+   "short": "Independent, often King James Only, churches.",
+   "split": "Grew from Baptists who left their conventions during the fundamentalist–modernist controversy in the early 1900s.",
+   "summary": "Fully independent congregations, often using only the King James Bible."
+  },
+  {
+   "id": "sda",
+   "parent": "baptist",
+   "name": "Seventh-day Adventist Church",
+   "year": "1863",
+   "end": true,
+   "short": "Keeps the Sabbath and awaits Christ’s return.",
+   "split": "Grew from the Millerite movement of William Miller, a Baptist preacher who expected Christ’s return in 1844. Those who kept the seventh-day Sabbath organised in 1863.",
+   "summary": "Known for Saturday worship, health teaching and hospitals. The movement drew from many churches, not only Baptists."
+  },
+  {
+   "id": "ame",
+   "parent": "methodist",
+   "name": "African Methodist Episcopal Church",
+   "year": "1816",
+   "end": true,
+   "short": "Founded by Richard Allen.",
+   "split": "Richard Allen and other Black Methodists in Philadelphia left after being mistreated in a white church; they founded the AME Church in 1816.",
+   "summary": "The oldest independent Black denomination in the United States.",
+   "more": [
+    {
+     "name": "AME Zion Church",
+     "year": "1821",
+     "note": ""
+    },
+    {
+     "name": "Christian Methodist Episcopal Church",
+     "year": "1870",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "umc",
+   "parent": "methodist",
+   "name": "United Methodist Church",
+   "year": "1968",
+   "short": "The largest Methodist church in the United States.",
+   "split": "Formed in 1968 when the Methodist Church merged with the Evangelical United Brethren.",
+   "summary": "A mainline Methodist church found worldwide."
+  },
+  {
+   "id": "gmc",
+   "parent": "umc",
+   "name": "Global Methodist Church",
+   "year": "2022",
+   "end": true,
+   "short": "Left the United Methodist Church.",
+   "split": "Formed in 2022 by congregations that left the UMC over Scripture and teaching on marriage.",
+   "summary": "A traditional Wesleyan church."
+  },
+  {
+   "id": "freemeth",
+   "parent": "methodist",
+   "name": "Free Methodist Church",
+   "year": "1860",
+   "end": true,
+   "short": "“Free” seats, free from slavery.",
+   "split": "Founded in New York in 1860 by Methodists who opposed slavery and the renting of church pews, and stressed holiness.",
+   "summary": "A Wesleyan holiness church."
+  },
+  {
+   "id": "salvarmy",
+   "parent": "holiness",
+   "name": "Salvation Army",
+   "year": "1865",
+   "end": true,
+   "short": "William and Catherine Booth.",
+   "split": "William Booth, a Methodist minister, began a mission in London’s East End in 1865; it became the Salvation Army in 1878.",
+   "summary": "A church known for its charity work, brass bands and military-style ranks."
+  },
+  {
+   "id": "cma",
+   "parent": "holiness",
+   "name": "Christian and Missionary Alliance",
+   "year": "1887",
+   "end": true,
+   "short": "Founded by A. B. Simpson.",
+   "split": "Presbyterian minister A. B. Simpson founded it in 1887 for missions.",
+   "summary": "Known for its missions and the “Fourfold Gospel”: Christ our Saviour, Sanctifier, Healer and Coming King."
+  },
+  {
+   "id": "nazarene",
+   "parent": "holiness",
+   "name": "Church of the Nazarene",
+   "year": "1908",
+   "end": true,
+   "short": "The largest holiness church.",
+   "split": "Several holiness groups united at Pilot Point, Texas, in 1908.",
+   "summary": "A Wesleyan holiness church worldwide."
+  },
+  {
+   "id": "wesleyan",
+   "parent": "holiness",
+   "name": "Wesleyan Church",
+   "year": "1968",
+   "end": true,
+   "short": "Wesleyan Methodists and Pilgrim Holiness joined.",
+   "split": "The Wesleyan Methodists, who left the Methodists over slavery in 1843, joined the Pilgrim Holiness Church in 1968.",
+   "summary": "A Wesleyan holiness church."
+  },
+  {
+   "id": "cogcleve",
+   "parent": "pentecostal",
+   "name": "Church of God (Cleveland, Tennessee)",
+   "year": "1886",
+   "end": true,
+   "short": "One of the oldest Pentecostal churches.",
+   "split": "Began as a holiness group in 1886 and became Pentecostal after 1906.",
+   "summary": "A large Pentecostal church worldwide."
+  },
+  {
+   "id": "cogic",
+   "parent": "pentecostal",
+   "name": "Church of God in Christ",
+   "year": "1907",
+   "end": true,
+   "short": "The largest Pentecostal church in the United States.",
+   "split": "Charles H. Mason founded it as a holiness church in 1897; after visiting Azusa Street he led it into Pentecostalism in 1907.",
+   "summary": "A mostly African American Pentecostal church."
+  },
+  {
+   "id": "aog",
+   "parent": "pentecostal",
+   "name": "Assemblies of God",
+   "year": "1914",
+   "end": true,
+   "short": "The largest Pentecostal fellowship worldwide.",
+   "split": "Pentecostal ministers met at Hot Springs, Arkansas, in 1914 to form a fellowship.",
+   "summary": "Known for missions; tens of millions of members worldwide."
+  },
+  {
+   "id": "foursquare",
+   "parent": "pentecostal",
+   "name": "Foursquare Church",
+   "year": "1927",
+   "end": true,
+   "short": "Founded by Aimee Semple McPherson.",
+   "split": "Grew from Aimee Semple McPherson’s Angelus Temple in Los Angeles; incorporated in 1927.",
+   "summary": "Named after the Foursquare Gospel: Christ as Saviour, Baptizer, Healer and Coming King."
+  },
+  {
+   "id": "charismatic",
+   "parent": "pentecostal",
+   "name": "Charismatic movement",
+   "year": "1960",
+   "end": true,
+   "short": "Pentecostal experience within older churches.",
+   "split": "From 1960 the gifts of the Spirit spread into Episcopal, Lutheran, Catholic and other churches, and into new independent churches.",
+   "summary": "Not one church but a movement across many.",
+   "more": [
+    {
+     "name": "Calvary Chapel",
+     "year": "1965",
+     "note": ""
+    },
+    {
+     "name": "Catholic Charismatic Renewal",
+     "year": "1967",
+     "note": ""
+    },
+    {
+     "name": "Vineyard",
+     "year": "1982",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}
